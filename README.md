@@ -12,7 +12,7 @@ A maintained dataset of **krea ai alternatives** options: what each one connects
 The tables below are generated from [`data/tools.json`](data/tools.json). Star counts and release tags are fetched live from the GitHub API by [`scripts/update.js`](scripts/update.js), which a weekly GitHub Action runs and commits only when something changed.
 
 <!-- LAST-CHECKED:START -->
-Live repository data last checked **2026-12-15** by [`scripts/update.js`](scripts/update.js), which runs weekly via GitHub Actions.
+Live repository data last checked **2026-12-21** by [`scripts/update.js`](scripts/update.js), which runs weekly via GitHub Actions.
 <!-- LAST-CHECKED:END -->
 
 Maintained by [a1adams](https://github.com/a1adams). Corrections are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -48,8 +48,8 @@ One row per tool, one column per thing people actually check before committing. 
 | **[Wireflow](#2-wireflow)** | Hosted MCP; see official connector setup | Yes | [check](https://www.wireflow.ai/pricing) | Image and video operations; model coverage varies | [pricing](https://www.wireflow.ai/pricing) | n/a |
 | **[Flora AI](#3-flora-ai)** | Hosted MCP with OAuth | Yes | n/a | Image and video operations; model coverage varies | n/a | n/a |
 | **[Freepik Spaces](#4-freepik-spaces)** | Magnific hosted MCP; follow current official setup | Yes | n/a | Image and video operations; model coverage varies | n/a | n/a |
-| **[Recraft](#5-recraft)** | n/a | Yes | n/a | Image operations; see documented model and format support | n/a | [recraft-ai/mcp-recraft-server](https://github.com/recraft-ai/mcp-recraft-server), 60 ★, v1.6.5 |
-| **[ComfyUI](#6-comfyui)** | n/a | Yes | n/a | Image and video operations; model coverage varies | n/a | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI), 151,349 ★, v0.49.0 |
+| **[Recraft](#5-recraft)** | n/a | Yes | n/a | Image operations; see documented model and format support | n/a | [recraft-ai/mcp-recraft-server](https://github.com/recraft-ai/mcp-recraft-server), 59 ★, v1.6.5 |
+| **[ComfyUI](#6-comfyui)** | n/a | Yes | n/a | Image and video operations; model coverage varies | n/a | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI), 152,303 ★, v0.49.0 |
 <!-- DATA-TABLE:END -->
 
 ## Capability scores

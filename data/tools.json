@@ -1,7 +1,7 @@
 {
   "keyword": "krea ai alternatives",
   "title": "Krea AI alternatives for generation, editing and reusable workflows",
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-21",
   "capabilityChecks": [
     {
       "key": "restApi",
@@ -186,11 +186,11 @@
         "vectorOutput": true
       },
       "live": {
-        "stars": 60,
+        "stars": 59,
         "lastPush": "2026-07-13T10:45:05Z",
         "latestRelease": "v1.6.5",
         "latestReleaseDate": "2025-08-06",
-        "checkedAt": "2026-12-15"
+        "checkedAt": "2026-12-21"
       }
     },
     {
@@ -220,11 +220,11 @@
         "vectorOutput": null
       },
       "live": {
-        "stars": 151349,
-        "lastPush": "2026-12-15T01:53:09Z",
+        "stars": 152303,
+        "lastPush": "2026-12-21T14:11:41Z",
         "latestRelease": "v0.49.0",
         "latestReleaseDate": "2026-12-15",
-        "checkedAt": "2026-12-15"
+        "checkedAt": "2026-12-21"
       }
     }
   ]
